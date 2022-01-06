@@ -10,6 +10,6 @@ Please **click here **(http://fazayab.ir/builder/myapi.php?csname=TourismCS) to 
 * Step 2- Download and unzip the [Eclipse (Epsilon version)](https://archive.eclipse.org/epsilon/1.5/distributions/eclipse-epsilon-1.5-win32-x86_64.zip).
 * Step 3- Run Eclipse and install the [Acceleo component](https://www.eclipse.org/acceleo/documentation/) on your Eclipse.
 
-### Main steps to install the CaaSSET plugin
+### Main steps to install [http://www.fazayab.ir/builder/CaaSSET_plugins.rar](the CaaSSET plaug-in)
 * Step 1- Download and unzip the CaaSSET plugin.
 * Step 2- Copy the extracted files and paste them in the "dropins" folder of the installed Eclipse.
