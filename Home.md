@@ -17,7 +17,6 @@ Please [click here](http://fazayab.ir/builder/myapi.php?csname=TourismCS) to obs
 
 ## *The web service interface (WSDL) of the PCASO intermediate web services*
 * Please [click here](http://www.fazayab.ir/pcaso/contextevaluation_interface.php?wsdl) to access the Web service interface (WSDL) of [PCASO Context Evaluation Service](http://www.fazayab.ir/pcaso/contextevaluation_interface.php?wsdl).
-(https://docs.oracle.com/javase/8/docs/technotes/guides/install/install_overview.html).
-* Step 2- Download and unzip the [Eclipse (Epsilon version)](https://archive.eclipse.org/epsilon/1.5/distributions/eclipse-epsilon-1.5-win32-x86_64.zip).
+* Please [click here](http://www.fazayab.ir/pcaso/contextservice_adapter_interface.php?wsdl) to access the Web service interface (WSDL) of [PCASO Adapter web service](http://www.fazayab.ir/pcaso/contextservice_adapter_interface.php?wsdl).
 * Step 3- Run Eclipse and install the [Acceleo component](https://www.eclipse.org/acceleo/documentation/) on your Eclipse.
 
