@@ -13,3 +13,7 @@ Please [click here](http://fazayab.ir/builder/myapi.php?csname=TourismCS) to obs
 ### Main steps to install the [CaaSSET plug-in](http://www.fazayab.ir/builder/CaaSSET_plugins.rar) for Eclipse
 * Step 1- Download and unzip the [CaaSSET plug-in](http://www.fazayab.ir/builder/CaaSSET_plugins.rar).
 * Step 2- Copy the extracted files and paste them in the "dropins" folder of the installed Eclipse.
+
+
+## *The web service interface (WSDL) of the PCASO intermediate web services*
+
