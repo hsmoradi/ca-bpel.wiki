@@ -4,7 +4,7 @@
 
 ### **Prerequisites to install the CaaSSET plugin**
 * Step 1- Check you have already installed JRE (Java Runtime Environment). We recommend JRE 1.8.
-* Step 2- Download and unzip the Epsilon version of Eclipse.
+* Step 2- Download and unzip the [Eclipse (Epsilon version)](https://archive.eclipse.org/epsilon/1.5/distributions/eclipse-epsilon-1.5-win32-x86_64.zip).
 * Step 3- Run Eclipse and install the Acceleo component on your Eclipse.
 
 ### Main steps to install the CaaSSET plugin
