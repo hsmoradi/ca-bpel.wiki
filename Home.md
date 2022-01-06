@@ -18,6 +18,6 @@ Please [click here](http://fazayab.ir/builder/myapi.php?csname=TourismCS) to obs
 ## *The web service interface (WSDL) of the PCASO intermediate web services*
 * Please [click here](http://www.fazayab.ir/pcaso/contextevaluation_interface.php?wsdl) to access the Web service interface (WSDL) of [PCASO Context Evaluation Service](http://www.fazayab.ir/pcaso/contextevaluation_interface.php?wsdl).
 * Please [click here](http://www.fazayab.ir/pcaso/contextservice_adapter_interface.php?wsdl) to access the Web service interface (WSDL) of [PCASO Adapter web service](http://www.fazayab.ir/pcaso/contextservice_adapter_interface.php?wsdl).
-* Please [click here](http://www.fazayab.ir/pcaso/contextservice_adapter_interface.php?wsdl) to access the Web service interface (WSDL) of [PCASO Adapter web service](http://www.fazayab.ir/pcaso/contextservice_adapter_interface.php?wsdl).
+* Please [click here](http://www.fazayab.ir/pcaso/listening_interface.php?wsdl) to access the Web service interface (WSDL) of [PCASO Listening web service](http://www.fazayab.ir/pcaso/listening_interface.php?wsdl).
 * Please [click here](http://www.fazayab.ir/pcaso/contextservice_adapter_interface.php?wsdl) to access the Web service interface (WSDL) of [PCASO Adapter web service](http://www.fazayab.ir/pcaso/contextservice_adapter_interface.php?wsdl).
 * Please [click here](http://www.fazayab.ir/pcaso/contextservice_adapter_interface.php?wsdl) to access the Web service interface (WSDL) of [PCASO Adapter web service](http://www.fazayab.ir/pcaso/contextservice_adapter_interface.php?wsdl).
